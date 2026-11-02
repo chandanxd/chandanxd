@@ -2,7 +2,7 @@
 
 I like to code, play games, and turn my ideas into working software. I'm curious about almost everything.
 
-- Building: a job application tracker API (FastAPI, PostgreSQL)
+- Building: [Flux](https://github.com/chandanxd/flux), an order processing backend system
 - Playing: Metro Saga - Metro 2033 Redux
 - Learning: DaVinci Resolve
 
