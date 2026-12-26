@@ -3,8 +3,8 @@
 I like to code, play games, and turn my ideas into working software. I'm curious about almost everything.
 
 - Building: [Flux](https://github.com/chandanxd/flux), an order processing backend system
-- Playing: Metro Saga - Metro 2033 Redux
-- Learning: DaVinci Resolve
+- Playing: Path of Exile 2
+- Learning: Blender
 
 Most of what I build is backend: Python and SQL on PostgreSQL. I use HTML, CSS and JavaScript only for frontends. I care about quality, clean work, and building things people are happy to use.
 
